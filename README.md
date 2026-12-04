@@ -12,7 +12,7 @@ Website: [dhairyashilrg.dev](https://dhairyashilrg.dev)
 Mostly MLIR's vector and affine dialects, plus NVVM lowering.
 
 <!-- PRS:START -->
-32 merged, 8 under review. The list updates itself from [the site](https://dhairyashilrg.dev/work).
+34 merged, 6 under review. The list updates itself from [the site](https://dhairyashilrg.dev/work).
 
 - [llvm/llvm-project#247734](https://github.com/llvm/llvm-project/pull/247734) [mlir][nvgpu] Add nvgpu.mma.block_scale and its lowering to NVVM (open)
 - [llvm/llvm-project#247728](https://github.com/llvm/llvm-project/pull/247728) [mlir][affine] Load the memref dialect in affine-super-vectorize (open)
@@ -20,8 +20,8 @@ Mostly MLIR's vector and affine dialects, plus NVVM lowering.
 - [llvm/llvm-project#247261](https://github.com/llvm/llvm-project/pull/247261) [mlir][affine] Mask SuperVectorize writes past the trip count (open)
 - [llvm/llvm-project#246463](https://github.com/llvm/llvm-project/pull/246463) [mlir][ArmSME] Do not legalize writes in `vector.mask` (open)
 - [llvm/llvm-project#245326](https://github.com/llvm/llvm-project/pull/245326) [mlir][x86][NFC] Drop in_bounds that the AMX dot-product test does not need (merged)
-- [llvm/llvm-project#245286](https://github.com/llvm/llvm-project/pull/245286) [mlir][ArmSME] Do not use the store loop for writes with out-of-bounds rows (open)
-- [llvm/llvm-project#245272](https://github.com/llvm/llvm-project/pull/245272) [mlir][ArmSME] Swap the in_bounds flags of transposed stores via ZA (open)
+- [llvm/llvm-project#245286](https://github.com/llvm/llvm-project/pull/245286) [mlir][ArmSME] Do not use the store loop for writes with out-of-bounds rows (merged)
+- [llvm/llvm-project#245272](https://github.com/llvm/llvm-project/pull/245272) [mlir][ArmSME] Swap the in_bounds flags of transposed stores via ZA (merged)
 - [llvm/llvm-project#245059](https://github.com/llvm/llvm-project/pull/245059) [mlir][bufferization] Fix deallocation with single-op regions like vector.mask (merged)
 - [llvm/llvm-project#245014](https://github.com/llvm/llvm-project/pull/245014) [mlir][ArmSME] Do not lower masked scalable column reads to loops (merged)
 - [llvm/llvm-project#245003](https://github.com/llvm/llvm-project/pull/245003) [mlir][x86] Do not lower masked or out-of-bounds reads to AMX (merged)
