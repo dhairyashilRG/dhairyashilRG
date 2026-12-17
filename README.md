@@ -1,11 +1,14 @@
 ## Dhairyashil R. Ghatage
 
-Compiler and performance engineer in Bangalore. Senior Member of Technical Staff at AMD, working on
-the uProf profiler. LLVM committer.
+Performance engineer in Bangalore. Senior Member of Technical Staff at AMD, on the uProf profiler
+team.
+
+Outside work, I contribute to MLIR and LLVM (I am an LLVM committer) and study how far the work of
+coding agents can be trusted. That work is personal and not part of my AMD role.
 
 Website: [dhairyashilrg.dev](https://dhairyashilrg.dev)
 
-### What I work on
+### Personal work
 
 - **Masking and bounds in MLIR.** How MLIR's vector code generation handles reads and writes that
   may run past the end of a buffer. I wrote the
